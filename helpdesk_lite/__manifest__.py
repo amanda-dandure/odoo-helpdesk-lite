@@ -1,0 +1,21 @@
+{
+    'name': 'Helpdesk Lite',
+    'version': '18.0.1.0.0',
+    'summary': 'Lightweight support ticket management for Odoo 18',
+    'author': 'Amandah Dandure',
+    'license': 'LGPL-3',
+    'category': 'Services/Helpdesk',
+    'depends': ['base', 'mail'],
+    'data': [
+        'security/helpdesk_security.xml',
+        'security/ir.model.access.csv',
+        'data/helpdesk_sequence.xml',
+        'data/helpdesk_stage_data.xml',
+        'views/helpdesk_stage_views.xml',
+        'views/helpdesk_ticket_views.xml',
+        'views/helpdesk_menu.xml',
+        'wizards/ticket_close_wizard_views.xml',
+    ],
+    'installable': True,
+    'application': True,
+}

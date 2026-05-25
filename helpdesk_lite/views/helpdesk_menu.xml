@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="helpdesk_menu_root"
+              name="Helpdesk"
+              sequence="50"
+              web_icon="helpdesk_lite,static/description/icon.png"/>
+
+    <menuitem id="helpdesk_menu_tickets"
+              name="Tickets"
+              parent="helpdesk_menu_root"
+              sequence="10"/>
+
+    <menuitem id="helpdesk_menu_all_tickets"
+              name="All Tickets"
+              parent="helpdesk_menu_tickets"
+              action="helpdesk_ticket_action"
+              sequence="10"
+              groups="helpdesk_lite.group_helpdesk_manager"/>
+
+    <menuitem id="helpdesk_menu_my_tickets"
+              name="My Tickets"
+              parent="helpdesk_menu_tickets"
+              action="helpdesk_my_ticket_action"
+              sequence="20"/>
+
+    <menuitem id="helpdesk_menu_config"
+              name="Configuration"
+              parent="helpdesk_menu_root"
+              sequence="90"
+              groups="helpdesk_lite.group_helpdesk_manager"/>
+
+    <menuitem id="helpdesk_menu_stages"
+              name="Stages"
+              parent="helpdesk_menu_config"
+              action="helpdesk_stage_action"
+              sequence="10"/>
+
+</odoo>
